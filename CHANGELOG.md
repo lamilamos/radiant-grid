@@ -6,3 +6,4 @@
 - 2025-09-14: tweak gas limits in config
 - 2025-09-14: add whitelist merkle verification
 - 2025-09-15: add pinata upload helper
+- 2025-09-15: wire up wallet connect
