@@ -8,3 +8,4 @@
 - 2025-09-15: add pinata upload helper
 - 2025-09-15: wire up wallet connect
 - 2025-09-16: improve error handling in deploy script
+- 2025-09-18: fix mint logic edge case
