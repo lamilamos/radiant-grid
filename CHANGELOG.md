@@ -10,3 +10,4 @@
 - 2025-09-16: improve error handling in deploy script
 - 2025-09-18: fix mint logic edge case
 - 2025-09-18: refactor contract for gas efficiency
+- 2025-09-28: reduce contract size
