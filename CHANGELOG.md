@@ -11,3 +11,4 @@
 - 2025-09-18: fix mint logic edge case
 - 2025-09-18: refactor contract for gas efficiency
 - 2025-09-28: reduce contract size
+- 2025-09-30: add batch mint support
